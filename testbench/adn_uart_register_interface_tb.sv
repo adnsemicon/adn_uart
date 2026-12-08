@@ -41,7 +41,7 @@ module adn_uart_register_interface_tb;
   `include "vip/adn_common_tb_headers.sv"
 
   `include "adn_uart_pkg.sv"
-  `include "pmi/typedef.svh"
+  `include "adn_common_pmi/typedef.svh"
 
   import adn_uart_pkg::*;
 
