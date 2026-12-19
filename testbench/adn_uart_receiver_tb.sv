@@ -304,7 +304,7 @@ module adn_uart_receiver_tb;
 
       end
 
-      note_case(result);
+      `NOTE_CASE(result)
 
     end
 
@@ -332,7 +332,7 @@ module adn_uart_receiver_tb;
 
       end
 
-      note_case(result);
+      `NOTE_CASE(result)
 
     end
 

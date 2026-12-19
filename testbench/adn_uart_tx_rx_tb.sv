@@ -484,7 +484,7 @@ module adn_uart_tx_rx_tb;
     $display("\n========== TEST 1: RESET ==========");
     reset_dut();
     result = ((tx_serial === 1'b1) && (rx_valid === 1'b0));
-    note_case(result);
+    `NOTE_CASE(result)
   endtask
 
   //////////////////////////////////////////////////////////////////////////////
@@ -501,7 +501,7 @@ module adn_uart_tx_rx_tb;
       monitor_tx(8'hA5, 8, 0, 0, 0, tx_result);
       send_tx(8'hA5, 8, 0, 0, 0);
     join
-    note_case(tx_result);
+    `NOTE_CASE(tx_result)
   endtask
 
   //////////////////////////////////////////////////////////////////////////////
@@ -527,7 +527,7 @@ module adn_uart_tx_rx_tb;
       send_uart(8'h3C, 8, 0, 0, 0);
     join
 
-    note_case(rx_result);
+    `NOTE_CASE(rx_result)
 
     // Return the RX line to loopback mode.
     rx_tb_enable = 1'b0;
@@ -565,8 +565,8 @@ module adn_uart_tx_rx_tb;
       send_tx(8'h55, 8, 0, 0, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
   endtask
 
@@ -592,8 +592,8 @@ module adn_uart_tx_rx_tb;
       send_tx(8'h15, 5, 0, 0, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
     // 6-bit data
     reset_dut();
@@ -607,8 +607,8 @@ module adn_uart_tx_rx_tb;
       send_tx(8'h2A, 6, 0, 0, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
     // 7-bit data
     reset_dut();
@@ -622,8 +622,8 @@ module adn_uart_tx_rx_tb;
       send_tx(8'h55, 7, 0, 0, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
     // 8-bit data
     reset_dut();
@@ -637,8 +637,8 @@ module adn_uart_tx_rx_tb;
       send_tx(8'hA5, 8, 0, 0, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
   endtask
 
@@ -670,8 +670,8 @@ module adn_uart_tx_rx_tb;
       send_tx(7'h55, 7, 1, 0, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
   endtask
 
@@ -691,7 +691,7 @@ module adn_uart_tx_rx_tb;
       monitor_tx(7'h55, 7, 1, 0, 0, tx_result);
       send_tx(7'h55, 7, 1, 0, 0);
     join
-    note_case(tx_result);
+    `NOTE_CASE(tx_result)
   endtask
 
   //////////////////////////////////////////////////////////////////////////////
@@ -717,7 +717,7 @@ module adn_uart_tx_rx_tb;
       monitor_rx(7'h55, rx_result);
       send_uart(7'h55, 7, 1, 0, 0);
     join
-    note_case(rx_result);
+    `NOTE_CASE(rx_result)
     rx_tb_enable = 1'b0;
   endtask
 
@@ -749,8 +749,8 @@ module adn_uart_tx_rx_tb;
       send_tx(7'h25, 7, 1, 1, 0);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
 
   endtask
 
@@ -771,7 +771,7 @@ module adn_uart_tx_rx_tb;
       send_tx(7'h55, 7, 1, 1, 0);
     join
 
-    note_case(tx_result);
+    `NOTE_CASE(tx_result)
   endtask
 
   //////////////////////////////////////////////////////////////////////////////
@@ -796,7 +796,7 @@ module adn_uart_tx_rx_tb;
       monitor_rx(7'h55, rx_result);
       send_uart(7'h55, 7, 1, 1, 0);
     join
-    note_case(rx_result);
+    `NOTE_CASE(rx_result)
 
     rx_tb_enable = 1'b0;
   endtask
@@ -828,8 +828,8 @@ module adn_uart_tx_rx_tb;
       send_tx(8'h96, 8, 0, 0, 1);
     join
 
-    note_case(tx_result);
-    note_case(rx_result);
+    `NOTE_CASE(tx_result)
+    `NOTE_CASE(rx_result)
   endtask
 
   //////////////////////////////////////////////////////////////////////////////
@@ -880,8 +880,8 @@ module adn_uart_tx_rx_tb;
 
       join
 
-      note_case(tx_result);
-      note_case(rx_result);
+      `NOTE_CASE(tx_result)
+      `NOTE_CASE(rx_result)
 
       // Ensure the transmitter is ready before starting the next byte.
       wait (tx_ready === 1'b1);
@@ -940,7 +940,7 @@ module adn_uart_tx_rx_tb;
       end
     join
 
-    note_case(bad_parity_result);
+    `NOTE_CASE(bad_parity_result)
 
     rx_tb_enable = 1'b0;
   endtask
@@ -994,7 +994,7 @@ module adn_uart_tx_rx_tb;
       end
     join
 
-    note_case(bad_stop_result);
+    `NOTE_CASE(bad_stop_result)
 
     rx_tb_enable = 1'b0;
   endtask
@@ -1029,8 +1029,8 @@ module adn_uart_tx_rx_tb;
       end
     join
 
-    note_case(result1);
-    note_case(result2);
+    `NOTE_CASE(result1)
+    `NOTE_CASE(result2)
 
   endtask
 
@@ -1076,8 +1076,8 @@ module adn_uart_tx_rx_tb;
 
     join
 
-    note_case(result1);
-    note_case(result2);
+    `NOTE_CASE(result1)
+    `NOTE_CASE(result2)
 
     rx_tb_enable = 1'b0;
   endtask

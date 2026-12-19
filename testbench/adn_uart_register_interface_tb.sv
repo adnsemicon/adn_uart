@@ -201,7 +201,7 @@ module adn_uart_register_interface_tb;
     pass = (actual === expected);
     if (!pass) $display("[%0t] FAIL: %-46s exp=0x%0h got=0x%0h", $time, name, expected, actual);
     else $display("[%0t] PASS: %-46s got=0x%0h", $time, name, actual);
-    note_case(pass);
+    `NOTE_CASE(pass)
   endtask
 
   task automatic check_bit(string name, logic actual, logic expected);

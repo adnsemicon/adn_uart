@@ -299,7 +299,7 @@ module adn_uart_transmitter_tb;
           tc_name, masked_exp, rx_data, nbits, parity_en, parity_type, extra_stop);
 
       fail_count++;
-      note_case(0);
+      `NOTE_CASE(0)
 
     end else begin
 
@@ -307,7 +307,7 @@ module adn_uart_transmitter_tb;
                rx_data, nbits, parity_en, parity_type, extra_stop);
 
       pass_count++;
-      note_case(1);
+      `NOTE_CASE(1)
 
     end
 
