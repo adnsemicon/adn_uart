@@ -1121,9 +1121,9 @@ module adn_uart_tx_rx_tb;
     // TEST SELECTION
     ////////////////////////////////////////////////////////////////////////
 
-    // Select an individual test using +TN=<test_name>.
+    // Select an individual test using +TN=<`TEST_NAME>.
     // Use +TN=all to execute the complete UART test suite.
-    case (test_name)
+    case (`TEST_NAME)
 
       "reset": test_1_reset();
       "tx": test_2_tx();
@@ -1167,7 +1167,7 @@ module adn_uart_tx_rx_tb;
 
       // Report an error if the requested test name is not supported.
       default: begin
-        $error("Unknown test name: %s", test_name);
+        $error("Unknown test name: %s", `TEST_NAME);
       end
     endcase
 

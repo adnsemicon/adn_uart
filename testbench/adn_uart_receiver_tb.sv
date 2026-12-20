@@ -148,7 +148,7 @@ module adn_uart_receiver_tb;
         received_valid = 1'b1;
         received_data  = data_o;
 
-        if (debug) begin
+        if (`DEBUG) begin
           $display("DEBUG: data_valid_o asserted at %0t, data_o=0x%02h", $time, data_o);
         end
       end
@@ -685,7 +685,7 @@ module adn_uart_receiver_tb;
     // TEST SELECTION
     //////////////////////////////////////////////////////////////////////////////////////////////////
 
-    case (test_name)
+    case (`TEST_NAME)
 
       "TC_001", "five_bit_no_parity": test_1_five_bit_no_parity();
       "TC_002", "six_bit_no_parity": test_2_six_bit_no_parity();
