@@ -30,10 +30,10 @@ See LICENSE file in the project root for full license information
 
 module adn_uart_transmitter_tb;
 
-  `TESTBENCH_SETUP
-
   timeunit 1ns;
   timeprecision 1ps;
+
+  `TESTBENCH_SETUP
 
   //////////////////////////////////////////////////////////////////////////////////////////////////
   // LOCALPARAMS
