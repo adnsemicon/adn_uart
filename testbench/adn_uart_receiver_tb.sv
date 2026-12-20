@@ -685,7 +685,7 @@ module adn_uart_receiver_tb;
     // TEST SELECTION
     //////////////////////////////////////////////////////////////////////////////////////////////////
 
-    case (`TEST_NAME)
+    case (`TEST)
 
       "TC_001", "five_bit_no_parity": test_1_five_bit_no_parity();
       "TC_002", "six_bit_no_parity": test_2_six_bit_no_parity();

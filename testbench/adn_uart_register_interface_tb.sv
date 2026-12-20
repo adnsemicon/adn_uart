@@ -615,7 +615,7 @@ module adn_uart_register_interface_tb;
     // TEST is expected to come from adn_common_tb_headers.sv (populated via
     // +TEST=TC_xxx plusarg, as seen in the "TEST: default" banner). Adjust
     // the case selector name here if your harness uses a different variable.
-    case (`TEST_NAME)
+    case (`TEST)
       "TC_001": tc_001_reset_values();
       "TC_002": tc_002_ctrl_rw_self_clear();
       "TC_003": tc_003_cfg_gated_write();

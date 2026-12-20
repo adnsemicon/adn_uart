@@ -412,7 +412,7 @@ module adn_uart_transmitter_tb;
 
     apply_reset();
 
-    case (`TEST_NAME)
+    case (`TEST)
       "TC_ALL": begin
         $display("T=%0t: starting tc_001", $time);
         tc_001_basic_8n1();
@@ -462,7 +462,7 @@ module adn_uart_transmitter_tb;
       "TC_010": tc_010_min_width_max_frame();
       "TC_011": tc_011_randomized_sweep();
       default: begin
-        $error("Unknown test case name '%s' specified in TN parameter", `TEST_NAME);
+        $error("Unknown test case name '%s' specified in TN parameter", `TEST);
         $finish;
       end
     endcase
