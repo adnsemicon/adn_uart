@@ -42,7 +42,6 @@ module adn_uart_tx_rx_tb;
 
   // Common testbench header providing test selection, pass/fail counters,
   // note_case(), VCD/debug handling, and final test summary.
-  `include "vip/adn_common_tb_headers.sv"
 
   //////////////////////////////////////////////////////////////////////////////////////////////////
   // LOCALPARAMS

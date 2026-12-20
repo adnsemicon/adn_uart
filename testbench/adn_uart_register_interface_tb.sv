@@ -37,8 +37,6 @@ module adn_uart_register_interface_tb;
   // IMPORTS
   //////////////////////////////////////////////////////////////////////////////////////////////////
 
-  // bring in the testbench essentials functions and macros
-  `include "vip/adn_common_tb_headers.sv"
 
   `include "adn_uart_pkg.sv"
   `include "adn_common_pmi/typedef.svh"
